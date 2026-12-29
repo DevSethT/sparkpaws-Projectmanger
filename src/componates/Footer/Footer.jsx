@@ -1,5 +1,9 @@
 function Footer() {
-    return (<></>);
+    return (<>
+    <footer className="footer">
+        <p>&copy; 2024 Sparkpaw Project Manager. All rights reserved.</p>
+    </footer>
+    </>);
 }
 
 export default Footer;

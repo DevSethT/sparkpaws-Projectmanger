@@ -1,0 +1,41 @@
+.navbar{
+    
+}
+
+.navbar-list{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+
+.navbar-item{
+    border-left: 1px solid white;
+    border-right: 1px solid white;
+    padding: 0 5px;
+}
+
+.navbar-toggle{
+    display: none;
+}
+
+
+@media screen and (max-width: 600px) {
+  /* Mobile styles go here */
+  .navbar {
+      flex-direction: column;
+      align-items: center;
+  }
+  .navbar-list {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+  }
+  .navbar-list.open {
+      display: flex;
+      padding: 0;
+  }
+  .navbar-toggle {
+      display: block;
+      justify-self: center;
+  }
+}

@@ -10,11 +10,27 @@ function HomePage() {
       <section className="home_hero">
         <div className="home_hero-aboutCard">
           <div className="home_hero-aboutImage">
-          <img src="https://via.placeholder.com/300" alt="Hero" />
+            <img src="https://via.placeholder.com/300" alt="Hero" />
           </div>
           <div className="home_hero-about">
-            <h2>About Me</h2>
-            <p>This is a brief introduction about me and my work.</p>
+            <h2>Seth Taylor</h2>
+            <p>
+              I'm a full-stack developer passionate about technology,
+              problem-solving, and building meaningful projects that make
+              everyday life a little easier. From developing websites to
+              experimenting with electronics, I'm always looking for
+              opportunities to learn, create, and improve. SparkPaws Workshop is
+              where I bring my ideas to life, showcase my work, and document my
+              journey as a software engineer.
+            </p>
+            </div>
+            <div className="home_hero-btns">
+              <NavLink className="home_hero-btn" to="/Projects">
+                Veiw Projects
+              </NavLink>
+              <NavLink className="home_hero-btn" to="/About">
+                More About Me
+              </NavLink>
           </div>
         </div>
         <div className="home_hero-skillsCard">
@@ -28,32 +44,32 @@ function HomePage() {
             <li className="home_hero-skillItem">Skill 6</li>
           </ul>
         </div>
-
       </section>
       <section className="home_projects">
         {/* here i want to map 3- 5 projects that i am proud of and would be featured */}
-        <ProjectCard 
+        <ProjectCard
           image="https://via.placeholder.com/150"
           title="Project 1"
           description="This is a description for Project 1."
           category="Category 1"
         />
-        <ProjectCard 
+        <ProjectCard
           image="https://via.placeholder.com/150"
           title="Project 2"
           description="This is a description for Project 2."
           category="Category 2"
         />
-        <ProjectCard 
+        <ProjectCard
           image="https://via.placeholder.com/150"
           title="Project 3"
           description="This is a description for Project 3."
           category="Category 3"
         />
 
-        <button className="home_project-btn"><NavLink to="/projects">View All Projects</NavLink></button>
+        <button className="home_project-btn">
+          <NavLink to="/projects">View All Projects</NavLink>
+        </button>
       </section>
-
     </main>
   );
 }

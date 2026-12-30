@@ -7,29 +7,52 @@
 .home_hero {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 20px;
-    border: 1px solid #ccc;
     padding: 20px;
     border-radius: 8px;
-
 }
 
-.home_hero-aboutCard {
+/* .home_hero-aboutCard {
     display: flex;
     gap: 20px;
     border: 1px solid #ccc;
     padding: 20px;
     border-radius: 8px;
+} */
+.home_hero-aboutCard{
+    display: grid;
+    grid-template-columns: 1fr, 1.5fr;
+    grid-template-areas: 
+    "picture about"
+    "picture none"
+    "buttons buttons";
+    gap: 30px;
 }
+
 .home_hero-aboutImage img {
     max-width: 100%;
     height: auto;
     border-radius: 8px;
+    grid-area: picture;
 }
 .home_hero-about {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    grid-area: about;
+}
+.home_hero-btns{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    grid-area: buttons;
+}
+
+.home_hero-btn{
+    border-radius: 8px;
+    border: solid 1px white;
+    padding: 5px;
 }
 .home_hero-skillsCard {
     display: flex;
@@ -52,6 +75,7 @@
     padding: 5px 10px;
     border-radius: 4px;
 }
+
 
 @media (max-width: 948px) {
     .home_projects {

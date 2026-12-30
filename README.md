@@ -161,6 +161,7 @@ Full-stack software engineering graduate passionate about building practical app
 
 - [GitHub](https://github.com/DevSethT)
 - [LinkedIn](https://www.linkedin.com/in/seth-taylor2001/)
+- [LiveSite](https://devsetht.github.io/sparkpaws-Projectmanger/)
 
 ---
 

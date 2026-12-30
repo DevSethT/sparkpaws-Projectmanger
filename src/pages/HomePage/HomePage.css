@@ -1,0 +1,63 @@
+.home_projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+.home_hero {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+
+}
+
+.home_hero-aboutCard {
+    display: flex;
+    gap: 20px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+}
+.home_hero-aboutImage img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.home_hero-about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.home_hero-skillsCard {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccc;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 8px;
+}
+.home_hero-skillsList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.home_hero-skillItem {
+    background-color: #f0f0f0;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+@media (max-width: 948px) {
+    .home_projects {
+        flex-direction: column;
+        gap: 8px;
+        justify-content: center;
+        align-items: center;
+    }
+}

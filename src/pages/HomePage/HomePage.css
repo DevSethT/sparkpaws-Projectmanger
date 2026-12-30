@@ -76,6 +76,13 @@
     border-radius: 4px;
 }
 
+.home_current-project{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
 
 @media (max-width: 948px) {
     .home_projects {

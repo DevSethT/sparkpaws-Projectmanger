@@ -23,14 +23,14 @@ function HomePage() {
               where I bring my ideas to life, showcase my work, and document my
               journey as a software engineer.
             </p>
-            </div>
-            <div className="home_hero-btns">
-              <NavLink className="home_hero-btn" to="/Projects">
-                Veiw Projects
-              </NavLink>
-              <NavLink className="home_hero-btn" to="/About">
-                More About Me
-              </NavLink>
+          </div>
+          <div className="home_hero-btns">
+            <NavLink className="home_hero-btn" to="/Projects">
+              View Projects
+            </NavLink>
+            <NavLink className="home_hero-btn" to="/About">
+              More About Me
+            </NavLink>
           </div>
         </div>
         <div className="home_hero-skillsCard">
@@ -69,6 +69,24 @@ function HomePage() {
         <button className="home_project-btn">
           <NavLink to="/projects">View All Projects</NavLink>
         </button>
+      </section>
+      <section className="home_current-project">
+        <h3 className="home_current-project-title">Cuurrently working on</h3>
+        <ProjectCard
+          image="https://via.placeholder.com/150"
+          title="Project 2"
+          description="This is a description for Project 2."
+          category="Category 2"
+        />
+      </section>
+      <section className="home_contact-section">
+        <h3 className="home_contact-title">Wanna Build Something together??</h3>
+        <p className="home_contact-subtext">
+          Have a project in mind? Lets Talk
+        </p>
+        <NavLink to="contact" className="home_contact-btn">
+          Contact Me
+        </NavLink>
       </section>
     </main>
   );

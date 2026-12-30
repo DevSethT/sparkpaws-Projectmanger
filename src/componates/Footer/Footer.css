@@ -4,6 +4,18 @@
     text-align: center;
 }
 
+.footer_socials{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer_img{
+    height: 30px;
+    width: 30px;
+}
+
 @media (max-width: 948px) {
     .footer {
         padding: 8px;

@@ -20,7 +20,7 @@ const projects = [
     liveUrl: "https://erautomotiveclinic.com",
     githubUrl: null,
     featured: true,
-    images: [],
+    images: ["https://via.placeholder.com/150"],
   },
   {
     id: 2,
@@ -34,8 +34,8 @@ const projects = [
     technologies: ["React", "Vite", "CSS", "React Router", "GitHub Pages"],
     liveUrl: "https://devsetht.github.io/sparkpaws-Projectmanger/",
     githubUrl: "https://github.com/DevSethT/sparkpaws-Projectmanger",
-    featured: true,
-    images: [],
+    featured: false,
+    images: ["https://via.placeholder.com/150"],
   },
   {
     id: 3,
@@ -50,7 +50,7 @@ const projects = [
     liveUrl: "https://wtwr.teamradicus.com",
     githubUrl: null,
     featured: true,
-    images: [],
+    images: ["https://via.placeholder.com/150"],
   },
   {
     id: 4,
@@ -150,4 +150,5 @@ const projects = [
   },
 ];
 
+export {projects}
 export default projects;

@@ -1,9 +1,13 @@
 import "./HomePage.css";
 import { NavLink } from "react-router-dom";
 import ProjectCard from "../../componates/ProjectCard/ProjectCard";
+import projects from "../../utils/Projects";
 
 
 function HomePage() {
+
+  const currentProject = projects.find((project) => project.id === 2);
+
   return (
     <main>
       <h1>Welcome to Sparkpaws Project Manager</h1>
@@ -47,37 +51,18 @@ function HomePage() {
       </section>
       <section className="home_projects">
         {/* here i want to map 3- 5 projects that i am proud of and would be featured */}
-        <ProjectCard
-          image="https://via.placeholder.com/150"
-          title="Project 1"
-          description="This is a description for Project 1."
-          category="Category 1"
-        />
-        <ProjectCard
-          image="https://via.placeholder.com/150"
-          title="Project 2"
-          description="This is a description for Project 2."
-          category="Category 2"
-        />
-        <ProjectCard
-          image="https://via.placeholder.com/150"
-          title="Project 3"
-          description="This is a description for Project 3."
-          category="Category 3"
-        />
-
+        {projects
+          .filter((project) => project.featured)
+          .map((project) => (
+            <ProjectCard key={project.id} project={project} />
+          ))}
         <button className="home_project-btn">
           <NavLink to="/projects">View All Projects</NavLink>
         </button>
       </section>
       <section className="home_current-project">
         <h3 className="home_current-project-title">Cuurrently working on</h3>
-        <ProjectCard
-          image="https://via.placeholder.com/150"
-          title="Project 2"
-          description="This is a description for Project 2."
-          category="Category 2"
-        />
+        <ProjectCard project={currentProject} />
       </section>
       <section className="home_contact-section">
         <h3 className="home_contact-title">Wanna Build Something together??</h3>

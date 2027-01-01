@@ -1,0 +1,27 @@
+.project_page{
+
+}
+
+.project_header{
+
+}
+
+.project_header-title{
+
+}
+
+.project_header-btn{
+
+}
+
+.projects_grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.projcts_list{
+
+}

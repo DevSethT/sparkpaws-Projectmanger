@@ -1,12 +1,12 @@
 import "./ProjectCard.css";
 
-function ProjectCard({ image, title, description, category }) {
+function ProjectCard({ project }) {
   return (
     <div className="projectCard">
-        <img src={image} alt={title} className="projectCard_image" />
-      <h3 className="projectCard_title">{title}</h3>
-      <p className="projectCard_catagory">{category}</p>
-      <p className="projectCard_description">{description}</p>
+        <img src={project.image} alt={project.name} className="projectCard_image" />
+      <h3 className="projectCard_title">{project.name}</h3>
+      <p className="projectCard_catagory">{project.category}</p>
+      <p className="projectCard_description">{project.shortDescription}</p>
       <button className="projectCard_button">View Project</button>
     </div>
   );
